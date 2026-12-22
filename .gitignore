@@ -1,0 +1,11 @@
+/build*/
+/cmake-build*/
+/.cache/
+/.idea/
+/.vscode/
+*.user
+*.log
+.env
+.env.*
+/*.png
+/*.mp4
